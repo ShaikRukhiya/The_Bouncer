@@ -1,0 +1,1 @@
+Restricted administrator-only demo resource.
